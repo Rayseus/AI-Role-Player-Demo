@@ -1,0 +1,52 @@
+[
+    {
+        "id": "cold_call_saas",
+        "title": "SaaS Cold Call",
+        "description": "You are calling a CTO of a mid-sized tech company to pitch our AI code assistant tool. The goal is to book a demo meeting.",
+        "difficulty": "Medium",
+        "goals": [
+            "Identify current pain points",
+            "Pitch core value proposition",
+            "Book a demo meeting for next week"
+        ],
+        "compatible_personas": [
+            "skeptical_cto",
+            "busy_manager"
+        ]
+    },
+    {
+        "id": "price_negotiation",
+        "title": "Contract Renewal Negotiation",
+        "description": "The client is happy with the product but thinks the price is too high. You need to defend the pricing while maintaining the relationship.",
+        "difficulty": "Hard",
+        "goals": [
+            "Justify value over price",
+            "Offer non-monetary incentives",
+            "Close the renewal"
+        ],
+        "compatible_personas": [
+            "procurement_manager"
+        ]
+    },
+    {
+        "id": "scenario_1772704282008",
+        "title": "Test",
+        "description": "This is a test",
+        "difficulty": "Medium",
+        "goals": [
+            "pass the test"
+        ],
+        "compatible_personas": [
+            "skeptical_cto"
+        ],
+        "scoring_weights": {
+            "manner": 90,
+            "discovery": 10
+        },
+        "voice_behavior": {
+            "interrupt_frequency": 0.8,
+            "speaking_pace": "slow",
+            "tone_style": "aggressive"
+        }
+    }
+]
